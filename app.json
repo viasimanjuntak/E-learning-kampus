@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "E-Learning Kampus",
+    "slug": "elearning-kampus-uas",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAF9F6"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.mahasiswa.elearningkampus",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#2B2D6E"
+      },
+      "permissions": ["READ_EXTERNAL_STORAGE", "CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Aplikasi butuh akses galeri untuk upload foto tugas."
+        }
+      ]
+    ]
+  }
+}
