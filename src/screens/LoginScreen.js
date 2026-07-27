@@ -17,6 +17,7 @@ import colors from '../constants/colors';
 import { saveSession } from '../services/storage';
 
 export default function LoginScreen({ navigation }) {
+  const [nama, setNama] = useState('');
   const [nim, setNim] = useState('');
   const [password, setPassword] = useState('');
   const [errors, setErrors] = useState({});
@@ -24,6 +25,10 @@ export default function LoginScreen({ navigation }) {
 
   function validate() {
     const newErrors = {};
+
+    if (!nama.trim()) {
+      newErrors.nama = 'Nama wajib diisi.';
+    }
 
     if (!nim.trim()) {
       newErrors.nim = 'NIM wajib diisi.';
@@ -46,7 +51,7 @@ export default function LoginScreen({ navigation }) {
 
     setSubmitting(true);
     // Di project nyata, ini bisa diganti pemanggilan API login.
-    const user = { nim: nim.trim(), nama: 'Mahasiswa ' + nim.trim() };
+    const user = { nim: nim.trim(), nama: nama.trim() };
     await saveSession(user);
     setSubmitting(false);
 
@@ -61,6 +66,21 @@ export default function LoginScreen({ navigation }) {
       <Text style={styles.logo}>🎓</Text>
       <Text style={styles.title}>E-Learning Kampus</Text>
       <Text style={styles.subtitle}>Masuk dengan akun mahasiswa kamu</Text>
+
+      <View style={styles.field}>
+        <Text style={styles.labelText}>Nama</Text>
+        <TextInput
+          style={[styles.input, errors.nama && styles.inputError]}
+          placeholder="Nama lengkap kamu"
+          value={nama}
+          onChangeText={(text) => {
+            setNama(text);
+            if (errors.nama) setErrors((e) => ({ ...e, nama: null }));
+          }}
+          autoCapitalize="words"
+        />
+        {!!errors.nama && <Text style={styles.errorText}>{errors.nama}</Text>}
+      </View>
 
       <View style={styles.field}>
         <Text style={styles.labelText}>NIM</Text>

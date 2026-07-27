@@ -12,7 +12,7 @@
 
 | Login Screen | Beranda | Detail Matkul |
 |:---:|:---:|:---:|
-| ![Login](assets/screenshots/login.png) | ![Home](assets/screenshots/home.png) | ![Feature](assets/screenshots/feature.png) |
+| ![Login](assets/login.png) | ![Home](assets/home.png) | ![Feature](assets/feature.png) |
 
 > Ambil screenshot dari HP kamu sendiri saat testing dan taruh di `assets/screenshots/`.
 
@@ -56,19 +56,19 @@ Scan QR Code dengan Expo Go di HP.
 
 ## 📦 Download APK
 
-[Download APK terbaru](LINK_APK_GITHUB_RELEASE_ATAU_DRIVE)
+[Download APK terbaru](https://expo.dev/accounts/viasmnjkt/projects/elearning-kampus-uas/builds/8191068c-a2d4-4a9b-9381-99a6f848f259)
 
 ---
 
 ## 🌐 Expo Snack
 
-[Buka di Expo Snack](LINK_EXPO_SNACK)
+[Buka di Expo Snack](https://snack.expo.dev/@viasmnjkt/a890d4)
 
 ---
 
 ## 👤 Developer
 
-**[FREDDY]** | [243303621223] | [PAGIA]
+**[viansimanjuntak]** | [243303621201] | [PAGIA]
 Universitas Prima Indonesia — Prodi Sistem Informasi
 Mata Kuliah: Pemrograman Mobile (TI-MOBILE-01)
 
@@ -83,3 +83,4 @@ useEffect+loading, EAS Build). Sebelum submit, pastikan kamu benar-benar memaham
 menyesuaikan data/tampilan sesuai gaya kamu sendiri, dan mengisi bagian Developer + Screenshots
 di atas — karena deklarasi UAS mengharuskan kode yang disubmit adalah hasil kerja kamu sendiri.
 "# tugas6" 
+"# E-learning-kampus" 

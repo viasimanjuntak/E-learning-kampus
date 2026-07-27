@@ -11,7 +11,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#FAF9F6"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "android": {
       "package": "com.mahasiswa.elearningkampus",
       "versionCode": 1,
@@ -19,7 +21,11 @@
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#2B2D6E"
       },
-      "permissions": ["READ_EXTERNAL_STORAGE", "CAMERA"]
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "plugins": [
       [
@@ -28,6 +34,12 @@
           "photosPermission": "Aplikasi butuh akses galeri untuk upload foto tugas."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e49e8559-bd28-4b4a-98ab-ed1c3168be45"
+      }
+    },
+    "owner": "viasmnjkt"
   }
 }

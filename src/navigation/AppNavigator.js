@@ -15,9 +15,9 @@ import { getSession } from '../services/storage';
 
 import LoginScreen from '../screens/LoginScreen';
 import HomeScreen from '../screens/HomeScreen';
-import MatkulListScreen from '../screens/MatkulListScreen';
+import MatkulListScreen from '../screens/MatkullistScreen';
 import DetailScreen from '../screens/DetailScreen';
-import ProgressScreen from '../screens/ProgressScreen';
+import ProgressScreen from '../screens/ProgressScreens';
 import ProfileScreen from '../screens/ProfileScreen';
 
 const RootStack = createNativeStackNavigator();
